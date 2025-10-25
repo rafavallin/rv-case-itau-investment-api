@@ -1,0 +1,16 @@
+.mvn/
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+*.class
+
+# IntelliJ
+out/
+
+# macOS
+.DS_Store
+
+# Lombok config
+lombok.config
